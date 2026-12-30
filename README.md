@@ -1,5 +1,5 @@
 # GitHub Pull Requests and Team Collaboration
-In LAB 8, we learned Git branching. In LAB 9, we learned Git merge and merge conflicts.
+we learned Git branching. In LAB 9, we learned Git merge and merge conflicts.
 
 Now let's understand how developers collaborate using GitHub Pull Requests (PRs).
 
